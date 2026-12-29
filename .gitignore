@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env*
+batch/
+book-render/
+*.wav
+*.mp4
+*.MP4
+!demo/*.mp4
+*.ttf
+*.otf
